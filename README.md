@@ -305,33 +305,6 @@ All collection was performed in strict compliance with each platform's terms of 
 
 Physiological data were recorded under UPV Ethics Committee approval (dossiers `P01_31-10-2025` and `P13_26-12-2025`). Conclusions about physiological response have external validity only for the small lab panel (13 subjects).
 
----
-
-## Citation
-
-If you use this work, please cite the thesis and the associated CLEF 2026 working-notes paper:
-
-```bibtex
-@mastersthesis{garciareal2026multimodal,
-  title   = {Multimodal Techniques for Social Media Analysis:
-             Application to the Valencia DANA and Sexism Detection
-             in the EXIST 2026 Challenge},
-  author  = {Garc{\'i}a Real, Juan Alfonso},
-  school  = {Universitat Polit{\`e}cnica de Val{\`e}ncia (ETSINF)},
-  year    = {2026},
-  type    = {Bachelor's Thesis}
-}
-
-@inproceedings{elirf2026exist,
-  title     = {ELiRF-UPV at EXIST 2026: Multimodal Fusion with
-               Physiological Signals for Sexism Detection in Memes and Videos},
-  author    = {Garc{\'i}a Real, Juan Alfonso and Ahuir Esteve, Vicent
-               and Castro Bleda, Mar{\'i}a Jos{\'e}},
-  booktitle = {Working Notes of CLEF 2026 -- Conference and Labs
-               of the Evaluation Forum},
-  year      = {2026},
-  series    = {CEUR Workshop Proceedings}
-}
 ```
 
 ---
